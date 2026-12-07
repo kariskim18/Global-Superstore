@@ -2,6 +2,8 @@
 I analyzed the Global Superstore dataset to identify customer purchasing trends, evaluate profitability, and explore their potential implications for e-commerce and marketing strategies.
 
 ![Finding 1](Images/Finding1)
+![Finding 2](Images/Finding2)
+![Finding 3](Images/Finding3)
 
 ## Project Objectives
 - Analyze customer purchasing behavior across different customer segments
