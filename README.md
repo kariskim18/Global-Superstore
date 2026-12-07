@@ -1,16 +1,27 @@
-# Superstore Analysis
-For my Data Curation & Management class, I used the global superstore dataset to identify customer trends and their potential e-commerce and marketing implications.
+# Global Superstore: Customer Analysis
+I analyzed the Global Superstore dataset to identify customer purchasing trends, evaluate profitability, and explore their potential implications for e-commerce and marketing strategies.
+
+## Project Objectives
+- Analyze customer purchasing behavior across different customer segments.
+- Identify high-value customers and evaluate their contribution to overall sales.
+- Examine the relationship between discount levels and profitability.
+- Translate data findings into potential business and marketing recommendations.
 
 ## Data/Technologies Used
 **Languages & Libraries:** Python, pandas, numpy, matplotlib.pyplot, seaborn, sqlite3
 
 **Data Source:** Kaggle
 
+## Key Findings
+- **Customer Segmentation**: The consumer segment represents the largest customer group, but corporate customers generated the highest average sales per customer
+- **Customer Value**: The top 10 customers accounted for 2.47% of total sales, and those who generate the most revenue aren't always the most profitable
+- **Discount Strategy**: Profitability is inverse to discount levels. Transactions with discounts above 40% have a -74.13% profit margin, suggesting potential opportunities to reassess promotional pricing strategies.
+
 ## Setup & Installation
 1. **Clone the repository**
     ```bash
-   git clone https://github.com
-   cd kariskim18
+   git clone [https://github.com](https://github.com/kariskim18/Global-Superstore.git)
+   cd Global-Superstore
    ```
 2. **Install the required packages:**
    ```bash
@@ -18,5 +29,5 @@ For my Data Curation & Management class, I used the global superstore dataset to
 
 3. **Run the notebook:**
    ```bash
-   jupyter notebook your-notebook-name.ipynb
+   jupyter notebook
    ```
