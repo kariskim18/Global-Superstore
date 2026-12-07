@@ -20,7 +20,7 @@ I analyzed the Global Superstore dataset to identify customer purchasing trends,
 ## Setup & Installation
 1. **Clone the repository**
     ```bash
-   git clone [https://github.com](https://github.com/kariskim18/Global-Superstore.git)
+   git clone https://github.com/kariskim18/Global-Superstore.git
    cd Global-Superstore
    ```
 2. **Install the required packages:**
