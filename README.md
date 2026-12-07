@@ -2,8 +2,8 @@
 For my Data Curation & Management class, I used the global superstore dataset to identify customer trends and their potential e-commerce and marketing implications.
 
 ## Data/Technologies Used
-** Languages & Libraries:** Python, pandas, numpy, matplotlib.pyplot, seaborn, sqlite3
-** Data Source:** Kaggle
+**Languages & Libraries:** Python, pandas, numpy, matplotlib.pyplot, seaborn, sqlite3
+**Data Source:** Kaggle
 
 ## Setup & Installation
 1. **Clone the repository**
