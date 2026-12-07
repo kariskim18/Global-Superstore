@@ -3,6 +3,7 @@ For my Data Curation & Management class, I used the global superstore dataset to
 
 ## Data/Technologies Used
 **Languages & Libraries:** Python, pandas, numpy, matplotlib.pyplot, seaborn, sqlite3
+
 **Data Source:** Kaggle
 
 ## Setup & Installation
