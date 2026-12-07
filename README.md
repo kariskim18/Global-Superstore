@@ -21,7 +21,14 @@ I analyzed the Global Superstore dataset to identify customer purchasing trends,
 - **Customer Value**: The top 10 customers accounted for 2.47% of total sales, and those who generate the most revenue aren't always the most profitable
 - **Discount Strategy**: Profitability is inverse to discount levels. Transactions with discounts above 40% have a -74.13% profit margin, suggesting potential opportunities to reassess promotional pricing strategies.
 
-## Setup & Installation
+## Methodology
+- Imported the Global Superstore dataset using Pandas
+- Inspected, cleaned, and prepared the dataset for analysis.
+- Aggregated transaction data to evaluate customer sales, profitability, and purchasing behavior
+- Used SQLite to store and query structured data.
+- Created visualizations using Matplotlib and Seaborn to communicate findings.
+
+## How to Run
 1. **Clone the repository**
     ```bash
    git clone https://github.com/kariskim18/Global-Superstore.git
