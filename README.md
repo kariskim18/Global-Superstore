@@ -2,10 +2,10 @@
 I analyzed the Global Superstore dataset to identify customer purchasing trends, evaluate profitability, and explore their potential implications for e-commerce and marketing strategies.
 
 ## Project Objectives
-- Analyze customer purchasing behavior across different customer segments.
-- Identify high-value customers and evaluate their contribution to overall sales.
-- Examine the relationship between discount levels and profitability.
-- Translate data findings into potential business and marketing recommendations.
+- Analyze customer purchasing behavior across different customer segments
+- Identify high-value customers and evaluate their contribution to overall sales
+- Examine the relationship between discount levels and profitability
+- Translate data findings into potential business and marketing recommendations
 
 ## Data/Technologies Used
 **Languages & Libraries:** Python, pandas, numpy, matplotlib.pyplot, seaborn, sqlite3
